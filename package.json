@@ -1,0 +1,20 @@
+{
+  "name": "DeepForest",
+  "version": "0.0.1",
+  "description": "基于Electron制作的深林文学部开源桌面软件",
+  "license": "MIT",
+  "author": "lestday233 <email@lestday233.eu.org>",
+  "type": "commonjs",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder",
+    "build:win": "electron-builder --win",
+    "build:mac": "electron-builder --mac",
+    "build:linux": "electron-builder --linux"
+  },
+  "devDependencies": {
+    "electron": "^43.0.0",
+    "electron-builder": "^26.15.3"
+  }
+}

@@ -1,0 +1,40 @@
+appId: com.deepforest.app
+productName: DeepForest
+directories:
+  output: dist
+
+files:
+  - "**/*"
+  - "!dist/**"
+  - "!node_modules/**/*.md"
+
+# ========== Windows ==========
+win:
+  target: nsis
+  icon: build/icon.ico
+  artifactName: DeepForest-${version}-Setup.exe
+
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: 深林
+  uninstallDisplayName: 深林
+
+# ========== macOS ==========
+mac:
+  target: 
+    - dmg
+  icon: build/icon.icns
+  artifactName: DeepForest-${version}.dmg
+  category: public.app-category.productivity
+  extendInfo:
+    CFBundleDisplayName: 深林
+    CFBundleName: 深林
+
+# ========== Linux ==========
+linux:
+  target: AppImage
+  artifactName: DeepForest-${version}.AppImage
+  category: Utility
